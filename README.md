@@ -1,3 +1,26 @@
+## openni2_camera (rolling) - 2.4.0-1
+
+The packages in the `openni2_camera` repository were released into the `rolling` distro by running `/usr/bin/bloom-release -r rolling -t rolling openni2_camera` on `Mon, 28 Dec 2026 23:00:46 -0000`
+
+The `openni2_camera` package was released.
+
+Version of package(s) in repository `openni2_camera`:
+
+- upstream repository: https://github.com/ros-drivers/openni2_camera.git
+- release repository: https://github.com/ros2-gbp/openni2_camera-release.git
+- rosdistro version: `2.3.0-2`
+- old version: `2.3.0-2`
+- new version: `2.4.0-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.0`
+- rosdep version: `0.26.0`
+- rosdistro version: `1.0.1`
+- vcstools version: `0.1.42`
+
+
 ## openni2_camera (rolling) - 2.3.0-1
 
 The packages in the `openni2_camera` repository were released into the `rolling` distro by running `/usr/bin/bloom-release openni2_camera -t rolling -r rolling` on `Wed, 21 May 2025 12:28:00 -0000`
